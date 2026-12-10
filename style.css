@@ -273,6 +273,13 @@ p {
 #gallery{
     background:#181818;
 }
+/* Gallery Container Width */
+
+#gallery .container{
+    width:90%;
+    max-width:1600px;
+    margin:0 auto;
+}
 
 .gallery-text{
     text-align:center;
@@ -285,7 +292,7 @@ p {
 
 #gallery-grid{
     display:grid;
-    grid-template-columns:repeat(5, minmax(0, 1fr));
+    grid-template-columns:repeat(8, minmax(0, 1fr));
     gap:6px;
 }
 
@@ -442,7 +449,7 @@ footer small{
     }
 
     #gallery-grid{
-    grid-template-columns:repeat(3, minmax(0, 1fr));
+    grid-template-columns:repeat(5, minmax(0, 1fr));
     gap:5px;
 }
 
@@ -527,7 +534,7 @@ footer small{
     }
 
     #gallery-grid{
-    grid-template-columns:repeat(2, minmax(0, 1fr));
+    grid-template-columns:repeat(3, minmax(0, 1fr));
     gap:4px;
 }
 
