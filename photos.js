@@ -464,4 +464,142 @@ const photos = [
       description:
       "道端の斜面に静かに口を開ける、戦時中の防空壕跡。草木に覆われながらも、すぐそばにある日常の風景の中で当時の記憶を静かに伝え続けています。"
    },
+
+   {
+      id: 21,
+
+      title: "",
+
+      image: "images/photo21.JPG",
+
+      location: "熊本県阿蘇郡南小国町",
+
+      date: "2026.11.20",
+
+      camera: "Canon EOS Kiss X10",
+
+      lens: "EF-S 18-55mm",
+
+      film: "Kodak Gold 200",
+
+      settings: "F8 / 1-320 / ISO200",
+
+      description:
+      ""
+   },
+
+   {
+      id: 22,
+
+      title: "",
+
+      image: "images/photo22.jpg",
+
+      location: "福岡県福岡市東区",
+
+      date: "2026.10.27",
+
+      camera: "iPhone16e",
+
+      lens: "",
+
+      film: "Camera app",
+
+      settings: "",
+
+      description:
+      ""
+   },
+
+   {
+      id: 23,
+
+      title: "",
+
+      image: "images/photo23.jpg",
+
+      location: "大分県",
+
+      date: "2026.10.27",
+
+      camera: "iPhone16e",
+
+      lens: "",
+
+      film: "Camera app",
+
+      settings: "",
+
+      description:
+      ""
+   },
+
+   {
+      id: 24,
+
+      title: "",
+
+      image: "images/photo24.jpg",
+
+      location: "大分県",
+
+      date: "2026.10.27",
+
+      camera: "iPhone16e",
+
+      lens: "",
+
+      film: "Camera app",
+
+      settings: "",
+
+      description:
+      ""
+   },
+
+   {
+      id: 25,
+
+      title: "",
+
+      image: "images/photo25.jpg",
+
+      location: "鹿児島県鹿児島市吉野町",
+
+      date: "2026.10.27",
+
+      camera: "iPhone16e",
+
+      lens: "",
+
+      film: "Camera app",
+
+      settings: "",
+
+      description:
+      ""
+   },
+
+   {
+      id: 26,
+
+      title: "",
+
+      image: "images/photo26.JPG",
+
+      location: "",
+
+      date: "2026.10.27",
+
+      camera: "iPhone16e",
+
+      lens: "",
+
+      film: "Camera app",
+
+      settings: "",
+
+      description:
+      ""
+   },
 ];
